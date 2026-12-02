@@ -1,0 +1,16 @@
+class Person:
+    def __init__(self, person_id, name):
+        self.id = person_id
+        self.name = name
+
+    def __hash__(self):
+        # Hash based on a unique attribute
+        return hash(self.id)
+
+    def __eq__(self, other):
+        # Equality check to ensure no duplicates based on `id`
+        return self.id == other.id if isinstance(other, Person) else False
+
+    def __repr__(self):
+        # This is just for a nicer printout of the Person objects
+        return f"Person(id={self.id}, name={self.name})"

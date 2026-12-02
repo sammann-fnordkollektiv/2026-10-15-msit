@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Learning: Vieport an Geräte (device) anpassen startet überhaupt erst das responsive Design-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="./style.css">
+  <title>Home Solutions</title>
+</head>
+<body>
+  <!-- Entscheidung 1: Semantisch sind das Logo und der Titel "header". Das
+   Einloggen erscheint mir "main". Die (header und main) gehören zusammen
+   in dem Design, also ein div um die beide drum herum für die Responsiveness.
+   Ich weiß aber nicht, ob das so tatsächlich gemacht wird.
+   "body" muss also flexbox aktivieren und header und main müssen row und
+   column können.
+   -->
+  <div id="responsive-div">
+    <header>
+      <img id="header-logo" src="./homes.svg"></img>
+      <h1>Home Solutions</h1>
+    </header>
+    <main>
+      <!-- Verdammt, ich habe vergessen, dass es ja auch section gibt. Statt
+       header und main hätte ich zwei sections verwenden semantisch verwenden
+       können. Aber ich glaube header und main sind semantisch korrekter.-->
+      <section>
+        <h1>Log In</h1>
+        <form>
+          <input type="text" placeholder="e-mail">
+          <input type="password" placeholder="password">
+          <button>Log In</button>
+         </form>
+         <p>Don't have an account? <a href="">Register</a></p>
+      </section>
+    </main>
+  </div>
+  <footer>
+  </footer>
+</body>
+</html>

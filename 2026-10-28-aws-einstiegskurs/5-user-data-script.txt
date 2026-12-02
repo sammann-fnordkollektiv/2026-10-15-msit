@@ -1,0 +1,8 @@
+#!/bin/bash
+# User Data
+# Installation von Apache-Webserver
+yum update -y
+yum install -y httpd
+systemctl start httpd
+systemctl enable httpd
+echo "<h1 align=center>System: $(hostname -f)</h1>" > /var/www/html/index.html

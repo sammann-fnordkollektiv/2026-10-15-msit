@@ -1,0 +1,39 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*{
+ 
+:root {
+    --color-dark-green: #1F3226;
+    --color-medium-green: #B8D3B0;
+    --color-grey: #DDDDDD;
+}
+
+body {
+    color: var(--color-medium-green);
+    background-color: var(--color-grey);
+}
+
+header h1{
+    background-image: url('./graphics/grcode.png');
+    background-repeat: no-repeat;
+    background-position: top right;
+    /* background-attachment: fixed;*/
+    background-size: 100px;
+}
+
+main {
+    background-color: var(--color-dark-green);
+    padding: 0.5rem 0.5rem;
+}
+
+footer a {
+    display: inline-block;
+    padding: 0.5rem 0.5rem;
+    background-color: var(--color-medium-green);
+    color: var(--color-dark-green);
+    text-decoration: none;
+}

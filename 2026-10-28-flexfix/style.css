@@ -1,0 +1,21 @@
+body {
+    background-image: url("netflix.jpg");
+    background-size: cover;
+    background-color: black;
+    background-blend-mode: overlay;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border: 1px solid blue;
+}
+
+.main-content{
+    border: 1px solid red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,192 @@
+/*markdown
+## Designentscheidungen
+
+1. Aufgabe: Seite stylen
+  1. IDE Codium ausgesucht, Git Projekt erstellen, usw. 
+  2. Wahl fällt auf external CSS, weil es professioneller erscheint. Später mit
+     anderen CSS-Frameworks leichter austauschbar, dann look'n'feel testen.
+2. Aufgabe: Hintergrundfarbe hinzufügen
+  1. "Leserlichkeit" gegoogelt und gelesen:  https://leserlich.info/
+  2. Dort den Kontrastrechner als Ausgangspunkt für body.
+  3. Für die Semantik die Komplementärfarbe zu 1. gewählt für HTML-Semantik 
+     header.
+  4. Die anderen beiden Semantik Elemente (section, footer) sind "analogous" aus 
+     https://htmlcolorcodes.com/
+  5. [Kontrast](https://leserlich.info/kontrastrechner) geprüft, OK.
+3. Aufgabe: Überschriften gestalten
+  1. Learning: mix-color kann von Grundbasisfarbe aus Abdunklungen berechnen
+  2. Serifenlose Schriftart ist leserlich.
+     https://leserlich.info/zeichen/schriftart
+  3. Schriftgröße: leserlicher ist für Schautext min-
+     desten 50% größer als der Lesetext. Ich habe 4.5em für h1 gewählt, weil es
+     bis h3 voraus denke und h3 wäre dann 1.5em groß, also das Mindestes.
+  4. calc() und var() kennen gelernt.
+4. Aufgabe: Abstände einfügen
+  1. <main> in die HTML eingefügt. "gap" kennen gelernt.
+  2. Jetzt, wo ich 3 <section> in <main> habe, kann ich den hintergrund
+     dynamisch gestalten? Ja.
+5. Aufgabe: Sei kreativ. 
+  1. Listen verändert.
+  2. Party hard eingefügt. Alles anderes würde die Leserlichkeit verschlecht-
+     ern.
+  3. section:hover widerspricht nicht der Leserlichkeit
+6. Aufgabe: Teile deine Arbeit
+  1. public: https://dreamy-cobbler-d83f48.netlify.app
+7. Sonstiges:
+  1. <footer> Text per CSS ändern 
+*/
+
+*, *::before, *::after {
+    box-sizing: border-box; /*Learning: Von Außenkante zu Außenkante intuitiver
+    zu berechnen.*/
+}
+
+:root {
+    --fontsizemin: 2.4375rem; /*39px sind Mindestgröße, weil Senioren und sehbe-
+    hinderte Menschen einen Visus von 0.4 haben und bei einem Abstand zum 
+    Desktop von 70 cm, ist für Lesetext eine Schriftgröße von 39 px empfohlen.
+    Die Konvertierung in rem ist 39px/16 = 2.4356 rem
+    https://leserlich.info/zeichen/schriftgroesse*/
+    --fontsizemax: 5rem; /*Learning: Es gibt calc()!*/ /*Learning: rem wird
+    für barrierefreie Layouts empfohlen*/ 
+    --fontsizebasis: clamp(var(--fontsizemin), 2.5vw + 20px, var(--fontsizemax));
+    /*1 rem ist standardmäßig im Browser 16px. Leserlich für Senioren ist ein 
+    Visus von 0,4. Bei einem Abstand zum Display von 70 cm sind 39 px für 
+    Lesetext empfohlen. https://leserlich.info/zeichen/schriftgroesse)*/ /*
+    Learning: clamp beachtet die Mindestgröße: clamp(MINDESTGRÖSSE, DYNAMISCHER
+    WERT, MAXIMALGRÖSSE)*/
+    /* specifc stuff */
+    --headercolorbase: white; /*Learning: Dieser Kommentar taucht praktischer
+    Weise bei "Inspect" nach dem Wert auf.*/ /*Learning: color-mix kann Farbwerte
+    berechnen.*/
+    --sectionbackgroundcolorbase: #5A002D;
+    --myname: "Karsten 🔥";
+    --copyrightyear: "2026";
+}
+
+/******************************************************************************
+* HTML Semantic
+******************************************************************************/
+
+body {
+    background-color: #005a5a; /*https://leserlich.info/kontrastrechner*/
+    color: white; /* Kontrast: 8,0:1*/
+    font-family: 'Helvetica', 'Calibri Regular', 'Verdana Regular ',
+      sans-serif; /*https://leserlich.info/zeichen/schriftart*/
+    font-size: var(--fontsizebasis);
+}
+
+header, main, section, footer {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+header, main, section {
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+header { 
+    background-color: #5A0000;
+    color: white; /* Kontrast: 14,6:1 */
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+section {
+    background-color: color-mix(
+        in srgb, 
+        var(--sectionbackgroundcolorbase) calc(100% - (var(--section-level) * 10%)), 
+        black
+        );
+}
+
+section:hover {
+    background-color: var(--sectionbackgroundcolorbase);
+}
+
+section:nth-child(1 of section) { --section-level: 1; }
+section:nth-child(2 of section) { --section-level: 2; }
+section:nth-child(3 of section) { --section-level: 3; }
+
+footer {
+    background-color: #5A2D00;
+    margin: 2rem;
+    border-radius: 2rem;
+    font-size: 1rem;
+}
+
+footer p {
+    /*Alten HTML Text unsichtbar machen*/
+    visibility: hidden;
+    position: relative; /* Den Textanker weg machen */
+}
+
+footer p::after {
+    /*&copy; 2024 Your Name. All rights reserved.*/
+    content: "© " var(--copyrightyear) " " var(--myname) ". All rights reserved.";
+    /*Neuen HTML Text sichtbar machen*/
+    visibility: visible;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/******************************************************************************
+* Headers
+* Spezifizität hier unten überschreibt entsprechendes von oben.
+* Hinweis: Kontrastwerte oben deshalb nicht mehr aktuell. Manuell für h1 - h3
+  geprüft: OK
+* Headers haben ein Level, von denen aus lassen sich viele Werte berechnen
+******************************************************************************/
+
+h1, h2, h3, h4, h5, h6 {
+  font-size: calc((var(--fontsizemax) - (0.5 * var(--level))) * var(--fontsizebasis));
+  color: color-mix(
+    in srgb, 
+    var(--headercolorbase) calc(100% - (var(--level) * 10%)), 
+    #005a5a
+  ); /* h2.color wird berechnet aus der Grundfarbe headercolorbase (gesetzt in 
+  :root. "color-mix" berechnet die Mischfarbe über den Farbraum srgb. "var(--
+  headercolorbase) 80%" ist ein Term. Er bedeutet, dass 80% Grundfarbe ge-
+  nommen werden und dann die restlichen (20%) ", black" genommen werden.
+  Meine Idee ist, dass die Header grundsätzlich die selbe Farben haben, aber 
+  desto kleiner der Header, desto abgedunkelter sind sie). 
+  [1]: Änderungen an Prozentzahl, weil bei 6 Headers sonst schwarz in h6
+  rauskommt.
+  [2]: Ab einschließlich b0b0b0 ist der Kontrast nicht mehr gut, sondern nur
+  noch "OK". Das wäre bei h4 der Fall. h3 ist also noch gut.
+  [3] JESUS HERRGOTT IM HIMMEL, ich kann die Berechnung für in h1,...h6 para-
+  metrisieren?!! 
+  [4] Anstat abzudunkeln, kann ich auch das Hintergrund-Grün-verwenden.
+  */
+  font-style: italic; /*Zu viele Hervorhebungen Verklecksen den Text. Hier
+  für die Leserlichkeit nur den Überschriften ein Italic hinzugefügt.
+  https://leserlich.info/zeichen/hervorhebungen
+  */
+  text-align: center;
+}
+
+h1 {
+    --level: 1;
+}
+
+h2 {
+    --level: 2;
+}
+
+h3 {
+    --level: 3;
+}
+
+ul {
+  list-style-type: square;
+}
+
+ol {
+  list-style-type: decimal-leading-zero;
+  padding-left: 5rem;
+}

@@ -1,0 +1,127 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --fontsizemin: 2.4375rem; /* 39px Mindestgröße laut leserlich.info */
+    --fontsizemax: 5rem; 
+    --fontsizebasis: clamp(var(--fontsizemin), 2.5vw + 20px, var(--fontsizemax));
+    
+    /* Farben */
+    --color-blue-very-dark: #004C6D;
+    --color-blue-dark: #158CBE;
+    --color-blue-medium: #55ADCD;
+    --color-blue-light: #D8E7FF;
+    --color-white: #FFFFFF;
+}
+
+body {
+    /* General */
+    background-color: var(--color-blue-dark);
+    font-family: 'Helvetica', 'Calibri Regular', 'Verdana Regular', sans-serif;
+    font-size: var(--fontsizebasis);
+    /* Specific */
+    display: flex;
+    justify-content: center; /* .login-container horizontal zentrieren */
+    align-items: center;     /* .login-container vertikal zentrieren */
+    padding: 2rem;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0.5rem 0.5rem 0.5rem black;
+}
+
+header {
+    color: var(--color-blue-light);
+    background-color: var(--color-blue-very-dark);
+    width: 100%; /* header section in div max breit */
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo {
+    width: 90%;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: clamp(var(--fontsizemin), 4vw + 10px, var(--fontsizemax));
+}
+
+main {
+    background-color: var(--color-white);
+    width: 100%; /* main section so breit wie header section */
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+main h1 {
+    color: var(--color-blue-very-dark);
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.1em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    border: 2px solid #ccc; 
+    border-radius: 0.5rem;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 0.8rem;
+    color: var(--color-white);
+    background-color: var(--color-blue-very-dark);
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+main p {
+    font-size: 1rem;
+    text-align: center;
+    padding: 1em
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-blue-very-dark) ;
+}
+
+/* Small display */
+@media (max-width: 500px) and (max-height: 500px) {
+    .login-container {
+        flex-direction: row;
+        max-width: 90%;      /* Nutzt mehr Breite auf kleinen Bildschirmen */
+    }
+
+    header, main {
+        width: 50%;          /* Beide teilen sich die Breite exakt 50/50 */
+    }
+}

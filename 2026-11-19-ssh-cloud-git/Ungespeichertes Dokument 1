@@ -1,0 +1,26 @@
+ja, das geht. Der Clone über HTTPS und der Push über SSH sind unabhängig, du musst nur die Remote-URL für den Push umstellen. Wenn du schon geklont hast:
+
+
+git remote set-url --push origin git@github.com:DEIN-USER/DEIN-REPO.git
+
+Pull läuft weiter über HTTPS, Push geht über SSH. Oder du machst es direkt im Script vor dem Clone, dann bleibt deine clone-Zeile unverändert:
+
+
+git config --global url."git@github.com:".pushInsteadOf "https://github.com/"
+
+Damit dein Deploy Key wirklich pushen darf, müssen zwei Dinge stimmen:
+
+Beim Deploy Key in GitHub muss "Allow write access" gesetzt sein. 
+    Der private Key muss auf der Instanz liegen, zum Beispiel ~/.ssh/deploy_keymit  chmod 600, plus Eintrag in ~/.ssh/config:
+
+Host github.com
+  IdentityFile ~/.ssh/deploy_key
+  IdentitiesOnly yes
+
+Beim ersten SSH-Kontakt fehlt sonst der Host Key, also einmal ssh-keyscan github.com >> ~/.ssh/known_hosts. Test mit ssh -T git@github.com, da muss "successfully authenticated" stehen.
+
+Zwei Sachen, die in deinem Script gerne schiefgehen:
+
+ 
+Clone und Push müssen als derselbe User laufen. Wenn _do_after_launch_ec2.sh als root klont, kann der ubuntu-User danach nicht pushen.
+Den privaten Key nicht ins user-data-Script schreiben, das kann jeder lesen, der die Instanz beschreiben darf.
