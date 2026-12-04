@@ -34,20 +34,58 @@ def validate_as_int_in_range(validate_me: str, lower: int, upper: int, recall) -
     try:
         some_int = int(validate_me)
     except ValueError:
-        failed(f"\n{validate_me} is out of range ({lower}-{upper}).")
-        return recall(upper)
-
+        handle_failed_get_choice(validate_me, recall, lower, upper)
     if not lower <= some_int <= upper:
-        failed(f"\n{validate_me} is out of range ({lower}-{upper}).")
-        return recall(upper)
+        handle_failed_get_choice(validate_me, recall, lower, upper)
 
     return some_int
 
 
+def handle_failed_get_choice(validate_me, recall, lower, upper):
+    failed(
+        f"\n{validate_me} is not a valid choice. Please select a number "
+        + f"between {lower} and {upper}."
+    )
+    return recall(upper)
+
+
 def add_contact() -> None:
     name = input_("Enter the name of the contact: ")
-    number = input_(f"Enter the phone number of {name}: ")
+    validate_me = input(f"Enter the phone number of {name}: ")
+    number = validate_as_phone_number(validate_me, add_contact)
     PHONE_BOOK[name] = number
+
+
+def validate_as_phone_number(validate_me: str, recall) -> str:
+    """
+    Validate a phone number:
+    1. Only digits, '-' or '+'
+    2. Must have exactly one '-'
+    3. A '+' must be the first character only
+    4. Amount of digits between [6..11]
+    """
+    digit_count = sum(char.isdigit() for char in validate_me)  # 4. is more readable
+    #    this way.
+
+    is_valid = (
+        all(char.isdigit() or char in "-+" for char in validate_me)
+        and validate_me.count("-") == 1
+        and (
+            "+" not in validate_me
+            or (validate_me.startswith("+") and validate_me.count("+") == 1)
+        )
+        and 6 <= digit_count <= 11
+    )
+
+    if is_valid:
+        return validate_me
+
+    failed(
+        f"\n{validate_me} is not a valid phone number. It should contain only "
+        + "digits, one optional hyphen (-), or a plus sign (+) at the start. "
+        + " It must contain 6 to 11 digits."
+    )
+    return recall()
 
 
 def remove_contact() -> None:
@@ -106,7 +144,8 @@ def main() -> None:
     while True:
         print_menu(options)
         choice = get_choice(len(options)) - 1
-        list(options.values())[choice]()
+        list(options.values())[choice]()  # system exit in function more elegant
+        # than breaking here if choice == 5
 
 
 if __name__ == "__main__":
