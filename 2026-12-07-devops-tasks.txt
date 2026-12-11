@@ -1,0 +1,12 @@
+
+Git für Version Control
+Linux und der Command Line
+Grundlegendem Networking und Security
+Docker und containerized Applications
+Cloud-Plattformen wie AWS
+Kubernetes für Container-Orchestration
+Monitoring-Tools für Anwendungen und Infrastructure
+Infrastructure-as-Code-Tools wie Terraform
+Configuration-Tools wie Ansible
+Scripting Languages wie Bash oder Python
+
