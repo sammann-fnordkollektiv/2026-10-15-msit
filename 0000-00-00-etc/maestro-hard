@@ -52,3 +52,43 @@ cdk python: private ACM für interne verschlüsselte Kommunikation
 - Kombination von Secrets Manager / Parameter Store mit CI/CD-Pipelines und Deployment-Strategien
 - Nutzung von Resource Policies für Secrets Manager (z.B. freigeben für bestimmte Konten/Services)
 
+## Hard-Mode-Themen zur Security Pillar
+
+- Detaillierte IAM-Policy-Analyse:
+  - Kombination aus Identity-Based Policies, Resource-Based Policies und Permission Boundaries
+  - Explizite Deny-Regeln und ihr Vorrang in komplexen Szenarien
+
+- Organisationenweite Logs:
+  - Zentraler Log-Account-Ansatz mit AWS Organizations
+  - S3-Bucket-Design für Unveränderlichkeit (Write-only von Accounts, Read-only für Security-Team)
+
+- Feinjustierung von CloudTrail:
+  - Selektives Aktivieren von Data Events (z.B. nur für bestimmte S3-Buckets)
+  - Lifecycle-Policies für mehrstufige Log-Aufbewahrung (Standard-Storage → Glacier)
+
+- GuardDuty in Tiefe:
+  - Typen von Findings (Reconnaissance, UnauthorizedAccess, Exfiltration)
+  - Integration in Incident-Response-Playbooks
+
+- Incident-Response-Architektur:
+  - Vorab definierte Runbooks (Containment, Ermittlung, Wiederherstellung)
+  - Vorbereitetes Isolieren kompromittierter Ressourcen (z.B. durch spezielle Quarantäne-Security-Groups)
+
+- Erweiterter "Keep people away from data":
+  - Just-in-Time-Access-Modelle
+  - Pseudonymisierung/Maskierung in Support-Werkzeugen
+  - Trennung von Pfaden: operativer Zugriff vs. Reporting/Analytics
+
+- Defense in Depth in größeren Umgebungen:
+  - Kombination aus VPC-Design, PrivateLink, VPC Endpoints und segmentierten Security-Groups
+  - Abbildung von Zonen (z.B. Public, App, Data, Admin) auf Subnetze und Routing
+
+## Hard-Mode-Themen zu "Running a Security Review"
+
+- Feingranulare Priorisierung von Findings (z.B. Kombination aus Impact x Likelihood)
+- Mapping von Security-Hub-Findings auf konkrete Runbooks und Ticketsysteme
+- Systematische Auswertung von Inspector-Findings über mehrere Accounts hinweg
+- Detaillierte Access-Analyzer-Analysen für komplexe Cross-Account-Beziehungen
+- Aufbau eines wiederkehrenden Review-Zyklus (monatlich/vierteljährlich) mit Metriken
+- Verknüpfung von IaC-Drift-Erkennung mit Security-Review-Ergebnissen
+- Standardisierte Evidenzformate für interne und externe Audits
