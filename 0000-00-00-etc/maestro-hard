@@ -1,0 +1,39 @@
+**Hard Mode – optionale Vertiefungen**
+
+- Feine Unterschiede REST vs. HTTP API Feature-Matrix im Detail
+- Routen-Design (ressourcenorientiert vs. RPC-Stil) und Versionierung (`/v1`, `/v2`)
+- Saubere, feingranulare CORS-Konfiguration pro Route/Stage
+- Zusammenspiel von API Gateway Throttling und Lambda-Concurrency
+- Systematische Fehleranalyse:
+  - CORS-Fehler vs. Auth-Fehler vs. 429 Throttling vs. App-Fehler
+- JWT-Validierung in HTTP APIs (Claims, Ablaufzeiten, Rollen)
+- Typische Patterns für konsistente Fehler-Responses und Statuscodes
+
+Hard-Mode-Themen (nur aufgelistet, nicht Teil dieser Lektion):
+
+
+- Detaillierte Muster und Kombinationen in EventBridge-JSON-Patterns
+- Mehrere Event-Busse (Custom Buses) und Trennung von Domänen
+- Unterschiedliche Fehler- und Retry-Strategien für Targets
+- Fortgeschrittene Verwendung von SQS und SNS in größeren Event-Landschaften
+- Architekturen mit komplexen Event-Flows (z.B. Choreografie zwischen vielen Services)
+
+AWSTemplateFormatVersion: "2010-09-09"- Detailliertere Kostenbetrachtung:
+  - Wann ist ein dauerhaft laufender Worker-EC2 günstiger als Lambda?
+  - Wie verhalten sich Kosten bei sehr häufig gedrückten Analytics-Endpoints?
+
+- Feinere Latenzbetrachtung:
+  - Wann sind Cold Starts für bestimmte Analytics-Reports noch akzeptabel?
+  - Strategien, um hot paths im Reporting „warm“ zu halten (ohne Details zu Provisioned Concurrency).
+
+- Beobachtbarkeit in Hybrid-Architekturen:
+  - Log-Korrelation zwischen Monolith-Requests und ausgelösten Lambdas
+  - Strukturierung von Metriken für „Kern“ vs. „Rand“-Workloads
+
+- Grenzfälle bei Verantwortungsschnitten:
+  - Wann ist ein Reporting-Endpoint „zu nah“ am Checkout, um ihn leicht rauszulösen?
+  - Wie vermeidet man übermäßig feingranulare Lambda-Zersplitterung?
+
+- Datenzugriff in Analytics-Lambdas:
+  - Unterschiedliche Muster für „direkt gegen OLTP-DB“ vs. „separate Analytics-Stores“
+  - Trade-offs zwischen fresher Data und Entkopplung vom Monolithen
