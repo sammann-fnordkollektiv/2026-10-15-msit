@@ -37,3 +37,18 @@ AWSTemplateFormatVersion: "2010-09-09"- Detailliertere Kostenbetrachtung:
 - Datenzugriff in Analytics-Lambdas:
   - Unterschiedliche Muster für „direkt gegen OLTP-DB“ vs. „separate Analytics-Stores“
   - Trade-offs zwischen fresher Data und Entkopplung vom Monolithen
+  
+  - Unterschied: TLS-Terminierung am ALB vs. TLS-Passthrough (konzeptionell, auch wenn ALB kein klassisches Passthrough macht)
+- Bedrohungsmodell: Was passiert, wenn ein interner Angreifer im VPC-Traffic schnüffelt und ALB→EC2 nur plain HTTP ist?
+- Konfiguration von HTTP→HTTPS-Redirects am ALB (Listener-Regeln, Auswirkungen auf Sicherheit und UX)
+- Unterschiedliche Zertifikate an CloudFront und ALB (Browser↔CF, CF↔ALB), inkl. Vertrauensketten und Regionen (us-east-1)
+- Einsatz privater ACM-Zertifikate in Multi-VPC/Hybrid-Szenarien (z.B. interne APIs, On-Prem-Anbindung)
+
+cdk python: private ACM für interne verschlüsselte Kommunikation
+
+- Feingranulare IAM-Policies für komplexe Secrets- und Parameter-Hierarchien
+- Detaillierte Betrachtung von Kostenoptimierung bei sehr vielen Secrets (Lifecycle, Aufräum-Strategien)
+- Typische Fehlerbilder bei Secret-Rotation (z.B. Race Conditions, Fallback-Strategien)
+- Kombination von Secrets Manager / Parameter Store mit CI/CD-Pipelines und Deployment-Strategien
+- Nutzung von Resource Policies für Secrets Manager (z.B. freigeben für bestimmte Konten/Services)
+
