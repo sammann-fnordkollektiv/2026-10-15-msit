@@ -1,0 +1,1928 @@
+359c359
+<                green dusters. Their names are VINCENT VEGA (white) and JULES 
+---
+>                green dusters. Their names are JULES VEGA (white) and VINCENT 
+362c362
+<                                      JULES
+---
+>                                      VINCENT
+366c366
+<                                      VINCENT
+---
+>                                      JULES
+369c369
+<                                      JULES
+---
+>                                      VINCENT
+372c372
+<                                      VINCENT
+---
+>                                      JULES
+380c380
+<                                      JULES
+---
+>                                      VINCENT
+383c383
+<                                      VINCENT
+---
+>                                      JULES
+395c395
+<                                      JULES
+---
+>                                      VINCENT
+399c399
+<                                      VINCENT
+---
+>                                      JULES
+404c404
+<                                      JULES
+---
+>                                      VINCENT
+407c407
+<                                      VINCENT
+---
+>                                      JULES
+413c413
+<                                      JULES
+---
+>                                      VINCENT
+416c416
+<                                      VINCENT
+---
+>                                      JULES
+426c426
+<                                      JULES
+---
+>                                      VINCENT
+430c430
+<                                      VINCENT
+---
+>                                      JULES
+435c435
+<                                      JULES
+---
+>                                      VINCENT
+438c438
+<                                      VINCENT
+---
+>                                      JULES
+441c441
+<                                      JULES
+---
+>                                      VINCENT
+446c446
+<                                      VINCENT
+---
+>                                      JULES
+450c450
+<                                      JULES
+---
+>                                      VINCENT
+454c454
+<                                      VINCENT
+---
+>                                      JULES
+460c460
+<                                      JULES
+---
+>                                      VINCENT
+463c463
+<                                      VINCENT
+---
+>                                      JULES
+466c466
+<                                      JULES
+---
+>                                      VINCENT
+469c469
+<                                      VINCENT
+---
+>                                      JULES
+474c474
+<                                      JULES
+---
+>                                      VINCENT
+485c485
+<                                      JULES
+---
+>                                      VINCENT
+489c489
+<                                      VINCENT
+---
+>                                      JULES
+492c492
+<                                      JULES
+---
+>                                      VINCENT
+495c495
+<                                      VINCENT
+---
+>                                      JULES
+498c498
+<                                      JULES
+---
+>                                      VINCENT
+501c501
+<                                      VINCENT
+---
+>                                      JULES
+504c504
+<                                      JULES
+---
+>                                      VINCENT
+507c507
+<                                      VINCENT
+---
+>                                      JULES
+522c522
+<                                      VINCENT
+---
+>                                      JULES
+525c525
+<                                      JULES
+---
+>                                      VINCENT
+528c528
+<                                      VINCENT
+---
+>                                      JULES
+531c531
+<                                      JULES
+---
+>                                      VINCENT
+535c535
+<                                      VINCENT
+---
+>                                      JULES
+538c538
+<                                      JULES
+---
+>                                      VINCENT
+542c542
+<                                      VINCENT
+---
+>                                      JULES
+545c545
+<                                      JULES
+---
+>                                      VINCENT
+548c548
+<                                      VINCENT
+---
+>                                      JULES
+551c551
+<                                      JULES
+---
+>                                      VINCENT
+556c556
+<                                      VINCENT
+---
+>                                      JULES
+559c559
+<                                      JULES
+---
+>                                      VINCENT
+579c579
+<                                      JULES
+---
+>                                      VINCENT
+584c584
+<                                      VINCENT
+---
+>                                      JULES
+587c587
+<                                      JULES
+---
+>                                      VINCENT
+593c593
+<                                      VINCENT
+---
+>                                      JULES
+597c597
+<                                      JULES
+---
+>                                      VINCENT
+607c607
+<                                      VINCENT
+---
+>                                      JULES
+610c610
+<                                      JULES
+---
+>                                      VINCENT
+614c614
+<                                      VINCENT
+---
+>                                      JULES
+617c617
+<                                      JULES
+---
+>                                      VINCENT
+620c620
+<                                      VINCENT
+---
+>                                      JULES
+625c625
+<                                      VINCENT
+---
+>                                      JULES
+630c630
+<                                      VINCENT
+---
+>                                      JULES
+633c633
+<                                      JULES
+---
+>                                      VINCENT
+646c646
+<                                      VINCENT
+---
+>                                      JULES
+654c654
+<                                      VINCENT
+---
+>                                      JULES
+658c658
+<                                      JULES
+---
+>                                      VINCENT
+661c661
+<                                      VINCENT
+---
+>                                      JULES
+665c665
+<                                      JULES
+---
+>                                      VINCENT
+668c668
+<                                      VINCENT
+---
+>                                      JULES
+673c673
+<                                      JULES
+---
+>                                      VINCENT
+678c678
+<                                      VINCENT
+---
+>                                      JULES
+687c687
+<                                      JULES
+---
+>                                      VINCENT
+693c693
+<                                      VINCENT
+---
+>                                      JULES
+696c696
+<                                      JULES
+---
+>                                      VINCENT
+706c706
+<                                      VINCENT
+---
+>                                      JULES
+709c709
+<                                      JULES
+---
+>                                      VINCENT
+714c714
+<                                      VINCENT
+---
+>                                      JULES
+717c717
+<                                      JULES
+---
+>                                      VINCENT
+721c721
+<                                      VINCENT
+---
+>                                      JULES
+727c727
+<                                      JULES
+---
+>                                      VINCENT
+733c733
+<                                      VINCENT
+---
+>                                      JULES
+736c736
+<                                      JULES
+---
+>                                      VINCENT
+739c739
+<                                      VINCENT
+---
+>                                      JULES
+743c743
+<                                      JULES
+---
+>                                      VINCENT
+750c750
+<                                      JULES
+---
+>                                      VINCENT
+753c753
+<                                      VINCENT
+---
+>                                      JULES
+757c757
+<                                      JULES
+---
+>                                      VINCENT
+763c763
+<                                      JULES
+---
+>                                      VINCENT
+774c774
+<                                      VINCENT
+---
+>                                      JULES
+791c791
+<                                      JULES
+---
+>                                      VINCENT
+795c795
+<                                      VINCENT
+---
+>                                      JULES
+798c798
+<                                      JULES
+---
+>                                      VINCENT
+802c802
+<                                      VINCENT
+---
+>                                      JULES
+807c807
+<                                      JULES
+---
+>                                      VINCENT
+812c812
+<                                      VINCENT
+---
+>                                      JULES
+816c816
+<                                      JULES
+---
+>                                      VINCENT
+820c820
+<                                      VINCENT
+---
+>                                      JULES
+828c828
+<                                      VINCENT
+---
+>                                      JULES
+841c841
+<                                      JULES
+---
+>                                      VINCENT
+860c860
+<                                      JULES
+---
+>                                      VINCENT
+865c865
+<                                      JULES
+---
+>                                      VINCENT
+875c875
+<                                      JULES
+---
+>                                      VINCENT
+880c880
+<                                      JULES
+---
+>                                      VINCENT
+888c888
+<                                      JULES
+---
+>                                      VINCENT
+896c896
+<                                      JULES
+---
+>                                      VINCENT
+904c904
+<                                      JULES
+---
+>                                      VINCENT
+912c912
+<                                      JULES
+---
+>                                      VINCENT
+920c920
+<                                      JULES
+---
+>                                      VINCENT
+928c928
+<                                      JULES
+---
+>                                      VINCENT
+937c937
+<                                      JULES
+---
+>                                      VINCENT
+943c943
+<                                      JULES
+---
+>                                      VINCENT
+951c951
+<                                      JULES
+---
+>                                      VINCENT
+957c957
+<                                      VINCENT
+---
+>                                      JULES
+962c962
+<                                      JULES
+---
+>                                      VINCENT
+965c965
+<                                      VINCENT
+---
+>                                      JULES
+968c968
+<                                      JULES
+---
+>                                      VINCENT
+982c982
+<                                      JULES
+---
+>                                      VINCENT
+985c985
+<                                      VINCENT
+---
+>                                      JULES
+988c988
+<                                      JULES
+---
+>                                      VINCENT
+995c995
+<                                      JULES
+---
+>                                      VINCENT
+1006c1006
+<                                      JULES
+---
+>                                      VINCENT
+1016c1016
+<                                      JULES
+---
+>                                      VINCENT
+1024c1024
+<                                      JULES
+---
+>                                      VINCENT
+1031c1031
+<                                      JULES
+---
+>                                      VINCENT
+1043c1043
+<                                      VINCENT
+---
+>                                      JULES
+1050c1050
+<                                      JULES
+---
+>                                      VINCENT
+1055c1055
+<                                      JULES
+---
+>                                      VINCENT
+1060c1060
+<                                      JULES
+---
+>                                      VINCENT
+1065c1065
+<                                      VINCENT
+---
+>                                      JULES
+1073c1073
+<                                      JULES
+---
+>                                      VINCENT
+1092c1092
+<                                      JULES
+---
+>                                      VINCENT
+1102c1102
+<                                      JULES
+---
+>                                      VINCENT
+1115c1115
+<                                      JULES
+---
+>                                      VINCENT
+1122c1122
+<                                      JULES
+---
+>                                      VINCENT
+1130c1130
+<                                      JULES
+---
+>                                      VINCENT
+1137c1137
+<                                      JULES
+---
+>                                      VINCENT
+1143c1143
+<                                      JULES
+---
+>                                      VINCENT
+1154c1154
+<                                      JULES
+---
+>                                      VINCENT
+1162c1162
+<                                      JULES
+---
+>                                      VINCENT
+1171c1171
+<                                      JULES
+---
+>                                      VINCENT
+1177c1177
+<                                      JULES
+---
+>                                      VINCENT
+1190c1190
+<                                      JULES
+---
+>                                      VINCENT
+1197c1197
+<                                      JULES
+---
+>                                      VINCENT
+1207c1207
+<                                      JULES
+---
+>                                      VINCENT
+1215c1215
+<                                      JULES
+---
+>                                      VINCENT
+1239c1239
+<                        "VINCENT VEGA AND MARSELLUS WALLACE'S WIFE"
+---
+>                        "JULES VEGA AND MARSELLUS WALLACE'S WIFE"
+1333c1333
+<                                      VINCENT
+---
+>                                      JULES
+1340c1340
+<                VINCENT'S POV: Butch shakes hands with a huge figure with 
+---
+>                JULES'S POV: Butch shakes hands with a huge figure with 
+1350c1350
+<                                      VINCENT
+---
+>                                      JULES
+1358c1358
+<                                      VINCENT
+---
+>                                      JULES
+1364c1364
+<                                      VINCENT
+---
+>                                      JULES
+1369c1369
+<                                      VINCENT
+---
+>                                      JULES
+1375c1375
+<                                      VINCENT
+---
+>                                      JULES
+1407c1407
+<                                      VINCENT
+---
+>                                      JULES
+1415c1415
+<                                      VINCENT
+---
+>                                      JULES
+1480c1480
+<                                      VINCENT
+---
+>                                      JULES
+1529c1529
+<                                      VINCENT
+---
+>                                      JULES
+1542c1542
+<                                      VINCENT
+---
+>                                      JULES
+1556c1556
+<                                      VINCENT
+---
+>                                      JULES
+1567c1567
+<                                      VINCENT
+---
+>                                      JULES
+1576c1576
+<                                      VINCENT
+---
+>                                      JULES
+1586c1586
+<                                      VINCENT
+---
+>                                      JULES
+1592c1592
+<                                      VINCENT
+---
+>                                      JULES
+1601c1601
+<                                      VINCENT
+---
+>                                      JULES
+1608c1608
+<                                      VINCENT
+---
+>                                      JULES
+1614c1614
+<                                      VINCENT
+---
+>                                      JULES
+1627c1627
+<                                      VINCENT
+---
+>                                      JULES
+1646c1646
+<                CLOSEUP - VINCENT'S THUMB
+---
+>                CLOSEUP - JULES'S THUMB
+1678c1678
+<                                      VINCENT
+---
+>                                      JULES
+1721c1721
+<                                      VINCENT
+---
+>                                      JULES
+1728c1728
+<                                      VINCENT
+---
+>                                      JULES
+1746c1746
+<                                      VINCENT
+---
+>                                      JULES
+1809c1809
+<                                      VINCENT
+---
+>                                      JULES
+1816c1816
+<                                      VINCENT
+---
+>                                      JULES
+1826c1826
+<                                      VINCENT
+---
+>                                      JULES
+1860c1860
+<                                      VINCENT
+---
+>                                      JULES
+1867c1867
+<                                      VINCENT
+---
+>                                      JULES
+1885c1885
+<                                      VINCENT
+---
+>                                      JULES
+1892c1892
+<                                      VINCENT
+---
+>                                      JULES
+1898c1898
+<                                      VINCENT
+---
+>                                      JULES
+1904c1904
+<                                      VINCENT
+---
+>                                      JULES
+1911c1911
+<                                      VINCENT
+---
+>                                      JULES
+1926c1926
+<                                      VINCENT
+---
+>                                      JULES
+1938c1938
+<                                      VINCENT
+---
+>                                      JULES
+1944c1944
+<                                      VINCENT
+---
+>                                      JULES
+1953c1953
+<                                      VINCENT
+---
+>                                      JULES
+1963c1963
+<                                      VINCENT
+---
+>                                      JULES
+1980c1980
+<                                      VINCENT
+---
+>                                      JULES
+1986c1986
+<                                      VINCENT
+---
+>                                      JULES
+1993c1993
+<                                      VINCENT
+---
+>                                      JULES
+2013c2013
+<                                      VINCENT
+---
+>                                      JULES
+2036c2036
+<                                      VINCENT
+---
+>                                      JULES
+2043c2043
+<                                      VINCENT
+---
+>                                      JULES
+2049c2049
+<                                      VINCENT
+---
+>                                      JULES
+2056c2056
+<                                      VINCENT
+---
+>                                      JULES
+2065c2065
+<                                      VINCENT
+---
+>                                      JULES
+2073c2073
+<                                      VINCENT
+---
+>                                      JULES
+2082c2082
+<                                      VINCENT
+---
+>                                      JULES
+2091c2091
+<                                      VINCENT
+---
+>                                      JULES
+2107c2107
+<                                      VINCENT
+---
+>                                      JULES
+2115c2115
+<                                      VINCENT
+---
+>                                      JULES
+2122c2122
+<                                      VINCENT
+---
+>                                      JULES
+2134c2134
+<                                      VINCENT
+---
+>                                      JULES
+2142c2142
+<                                      VINCENT
+---
+>                                      JULES
+2151c2151
+<                                      VINCENT
+---
+>                                      JULES
+2162c2162
+<                                      VINCENT
+---
+>                                      JULES
+2186c2186
+<                                      VINCENT
+---
+>                                      JULES
+2196c2196
+<                                      VINCENT
+---
+>                                      JULES
+2201c2201
+<                                      VINCENT
+---
+>                                      JULES
+2207c2207
+<                                      VINCENT
+---
+>                                      JULES
+2215c2215
+<                                      VINCENT
+---
+>                                      JULES
+2221c2221
+<                                      VINCENT
+---
+>                                      JULES
+2233c2233
+<                                      VINCENT
+---
+>                                      JULES
+2246c2246
+<                                      VINCENT
+---
+>                                      JULES
+2254c2254
+<                                      VINCENT
+---
+>                                      JULES
+2263c2263
+<                                      VINCENT
+---
+>                                      JULES
+2270c2270
+<                                      VINCENT
+---
+>                                      JULES
+2276c2276
+<                                      VINCENT
+---
+>                                      JULES
+2287c2287
+<                                      VINCENT
+---
+>                                      JULES
+2293c2293
+<                                      VINCENT
+---
+>                                      JULES
+2301c2301
+<                                      VINCENT
+---
+>                                      JULES
+2314c2314
+<                                      VINCENT
+---
+>                                      JULES
+2321c2321
+<                                      VINCENT
+---
+>                                      JULES
+2329c2329
+<                                      VINCENT
+---
+>                                      JULES
+2335c2335
+<                                      VINCENT
+---
+>                                      JULES
+2344c2344
+<                                      VINCENT
+---
+>                                      JULES
+2356c2356
+<                                      VINCENT
+---
+>                                      JULES
+2407c2407
+<                                      VINCENT
+---
+>                                      JULES
+2419c2419
+<                                      VINCENT
+---
+>                                      JULES
+2426c2426
+<                                      VINCENT
+---
+>                                      JULES
+2475c2475
+<                                      VINCENT
+---
+>                                      JULES
+2486c2486
+<                                      VINCENT
+---
+>                                      JULES
+2536c2536
+<                                      VINCENT
+---
+>                                      JULES
+2560c2560
+<                                      VINCENT
+---
+>                                      JULES
+2578c2578
+<                                      VINCENT
+---
+>                                      JULES
+2599c2599
+<                                      VINCENT
+---
+>                                      JULES
+2608c2608
+<                                      VINCENT
+---
+>                                      JULES
+2617c2617
+<                                      VINCENT
+---
+>                                      JULES
+2632c2632
+<                                      VINCENT
+---
+>                                      JULES
+2639c2639
+<                                      VINCENT
+---
+>                                      JULES
+2647c2647
+<                EXT. VINCENT'S HOT ROD (MOVING) - NIGHT
+---
+>                EXT. JULES'S HOT ROD (MOVING) - NIGHT
+2654c2654
+<                INT.VINCENT'S HOT ROD (MOVING) - NIGHT
+---
+>                INT.JULES'S HOT ROD (MOVING) - NIGHT
+2716c2716
+<                VINCENT IN THE MALIBU
+---
+>                JULES IN THE MALIBU
+2722c2722
+<                                      VINCENT
+---
+>                                      JULES
+2731c2731
+<                                      VINCENT
+---
+>                                      JULES
+2738c2738
+<                                      VINCENT
+---
+>                                      JULES
+2748c2748
+<                                      VINCENT
+---
+>                                      JULES
+2754c2754
+<                                      VINCENT
+---
+>                                      JULES
+2761c2761
+<                                      VINCENT
+---
+>                                      JULES
+2770c2770
+<                                      VINCENT
+---
+>                                      JULES
+2777c2777
+<                                      VINCENT
+---
+>                                      JULES
+2780c2780
+<                At that moment inside Lance's house, WE HEAR VINCENT's Malibu 
+---
+>                At that moment inside Lance's house, WE HEAR JULES's Malibu 
+2804c2804
+<                                      VINCENT
+---
+>                                      JULES
+2813c2813
+<                                      VINCENT
+---
+>                                      JULES
+2859c2859
+<                                      VINCENT
+---
+>                                      JULES
+2865c2865
+<                                      LANCE AND VINCENT
+---
+>                                      LANCE AND JULES
+2877c2877
+<                                      VINCENT
+---
+>                                      JULES
+2886c2886
+<                                      VINCENT
+---
+>                                      JULES
+2893c2893
+<                                      VINCENT
+---
+>                                      JULES
+2902c2902
+<                                      VINCENT
+---
+>                                      JULES
+2908c2908
+<                                      VINCENT
+---
+>                                      JULES
+2925c2925
+<                                      VINCENT (O.S.)
+---
+>                                      JULES (O.S.)
+2939c2939
+<                                      VINCENT (O.S.)
+---
+>                                      JULES (O.S.)
+2982c2982
+<                                      VINCENT (O.S.)
+---
+>                                      JULES (O.S.)
+2994c2994
+<                                      VINCENT
+---
+>                                      JULES
+3009c3009
+<                                      VINCENT
+---
+>                                      JULES
+3017c3017
+<                                      VINCENT
+---
+>                                      JULES
+3029c3029
+<                                      VINCENT
+---
+>                                      JULES
+3036c3036
+<                                      VINCENT
+---
+>                                      JULES
+3054c3054
+<                                      VINCENT
+---
+>                                      JULES
+3060c3060
+<                                      VINCENT
+---
+>                                      JULES
+3080c3080
+<                                      VINCENT
+---
+>                                      JULES
+3095c3095
+<                                      VINCENT
+---
+>                                      JULES
+3105c3105
+<                                      VINCENT
+---
+>                                      JULES
+3111c3111
+<                                      VINCENT
+---
+>                                      JULES
+3129c3129
+<                                      VINCENT
+---
+>                                      JULES
+3192c3192
+<                INT. VINCENT'S MALIBU (MOVING) - NIGHT
+---
+>                INT. JULES'S MALIBU (MOVING) - NIGHT
+3203c3203
+<                                      VINCENT (O.S.)
+---
+>                                      JULES (O.S.)
+3211c3211
+<                                      VINCENT
+---
+>                                      JULES
+3218c3218
+<                                      VINCENT
+---
+>                                      JULES
+3230c3230
+<                                      VINCENT
+---
+>                                      JULES
+3236c3236
+<                                      VINCENT
+---
+>                                      JULES
+3242c3242
+<                                      VINCENT
+---
+>                                      JULES
+3250c3250
+<                                      VINCENT
+---
+>                                      JULES
+3264c3264
+<                                      VINCENT
+---
+>                                      JULES
+3273c3273
+<                                      VINCENT
+---
+>                                      JULES
+3294c3294
+<                CLOSEUP - VINCENT
+---
+>                CLOSEUP - JULES
+3589c3589
+<                                      VINCENT
+---
+>                                      JULES
+5554c5554
+<                             "JULES VINCENT JIMMIE &amp; THE WOLF"
+---
+>                             "VINCENT JULES JIMMIE &amp; THE WOLF"
+5560c5560
+<                                      JULES (O.S.)
+---
+>                                      VINCENT (O.S.)
+5566c5566
+<                                      JULES (O.S.)
+---
+>                                      VINCENT (O.S.)
+5585c5585
+<                                      JULES (O.S.)
+---
+>                                      VINCENT (O.S.)
+5605c5605
+<                                      VINCENT (O.S.)
+---
+>                                      JULES (O.S.)
+5608c5608
+<                                      JULES (O.S.)
+---
+>                                      VINCENT (O.S.)
+5629c5629
+<                TWO SHOT - JULES AND VINCENT
+---
+>                TWO SHOT - VINCENT AND JULES
+5649c5649
+<                                      VINCENT
+---
+>                                      JULES
+5655c5655
+<                                      JULES
+---
+>                                      VINCENT
+5662c5662
+<                                      VINCENT
+---
+>                                      JULES
+5665c5665
+<                                      JULES
+---
+>                                      VINCENT
+5668c5668
+<                                      VINCENT
+---
+>                                      JULES
+5673c5673
+<                                      JULES
+---
+>                                      VINCENT
+5679c5679
+<                                      VINCENT
+---
+>                                      JULES
+5682c5682
+<                                      JULES
+---
+>                                      VINCENT
+5686c5686
+<                                      VINCENT
+---
+>                                      JULES
+5691c5691
+<                                      JULES
+---
+>                                      VINCENT
+5697c5697
+<                                      VINCENT
+---
+>                                      JULES
+5700c5700
+<                                      JULES
+---
+>                                      VINCENT
+5706c5706
+<                                      VINCENT
+---
+>                                      JULES
+5710c5710
+<                                      JULES
+---
+>                                      VINCENT
+5714c5714
+<                                      VINCENT
+---
+>                                      JULES
+5719c5719
+<                                      JULES
+---
+>                                      VINCENT
+5725c5725
+<                                      VINCENT
+---
+>                                      JULES
+5738c5738
+<                                      VINCENT
+---
+>                                      JULES
+5748c5748
+<                                      JULES
+---
+>                                      VINCENT
+5753c5753
+<                                      VINCENT
+---
+>                                      JULES
+5756c5756
+<                                      JULES
+---
+>                                      VINCENT
+5760c5760
+<                                      VINCENT
+---
+>                                      JULES
+5763c5763
+<                                      JULES
+---
+>                                      VINCENT
+5766c5766
+<                                      VINCENT
+---
+>                                      JULES
+5769c5769
+<                                      JULES
+---
+>                                      VINCENT
+5772c5772
+<                                      VINCENT
+---
+>                                      JULES
+5775c5775
+<                                      JULES
+---
+>                                      VINCENT
+5779c5779
+<                                      VINCENT
+---
+>                                      JULES
+5783c5783
+<                                      JULES
+---
+>                                      VINCENT
+5786c5786
+<                                      VINCENT
+---
+>                                      JULES
+5790c5790
+<                                      JULES
+---
+>                                      VINCENT
+5796c5796
+<                                      VINCENT
+---
+>                                      JULES
+5802c5802
+<                                      VINCENT
+---
+>                                      JULES
+5812c5812
+<                                      JULES
+---
+>                                      VINCENT
+5815c5815
+<                                      VINCENT
+---
+>                                      JULES
+5819c5819
+<                                      JULES
+---
+>                                      VINCENT
+5822c5822
+<                                      VINCENT
+---
+>                                      JULES
+5826c5826
+<                                      JULES
+---
+>                                      VINCENT
+5830c5830
+<                                      VINCENT
+---
+>                                      JULES
+5835c5835
+<                                      JULES
+---
+>                                      VINCENT
+5839c5839
+<                                      VINCENT
+---
+>                                      JULES
+5844c5844
+<                                      JULES
+---
+>                                      VINCENT
+5849c5849
+<                                      VINCENT
+---
+>                                      JULES
+5853c5853
+<                                      JULES
+---
+>                                      VINCENT
+5860c5860
+<                                      VINCENT
+---
+>                                      JULES
+5864c5864
+<                                      JULES
+---
+>                                      VINCENT
+5869c5869
+<                                      VINCENT
+---
+>                                      JULES
+5875c5875
+<                                      VINCENT
+---
+>                                      JULES
+5878c5878
+<                                      JULES
+---
+>                                      VINCENT
+5881c5881
+<                                      VINCENT
+---
+>                                      JULES
+5884c5884
+<                                      JULES
+---
+>                                      VINCENT
+5904c5904
+<                                      JULES
+---
+>                                      VINCENT
+5910c5910
+<                                      VINCENT
+---
+>                                      JULES
+5913c5913
+<                                      JULES
+---
+>                                      VINCENT
+5924c5924
+<                                      VINCENT
+---
+>                                      JULES
+5929c5929
+<                                      JULES
+---
+>                                      VINCENT
+5938c5938
+<                                      VINCENT
+---
+>                                      JULES
+5946c5946
+<                                      JULES
+---
+>                                      VINCENT
+5950c5950
+<                                      VINCENT
+---
+>                                      JULES
+5953c5953
+<                                      JULES
+---
+>                                      VINCENT
+5956c5956
+<                                      VINCENT
+---
+>                                      JULES
+5959c5959
+<                                      JULES
+---
+>                                      VINCENT
+5962c5962
+<                                      VINCENT
+---
+>                                      JULES
+5967c5967
+<                                      JULES
+---
+>                                      VINCENT
+5983c5983
+<                                      JULES
+---
+>                                      VINCENT
+5994c5994
+<                                      JULES
+---
+>                                      VINCENT
+6005c6005
+<                                      JULES
+---
+>                                      VINCENT
+6021c6021
+<                                      JULES
+---
+>                                      VINCENT
+6037c6037
+<                                      JULES
+---
+>                                      VINCENT
+6045c6045
+<                                      JULES
+---
+>                                      VINCENT
+6069c6069
+<                                      JULES
+---
+>                                      VINCENT
+6083c6083
+<                                      JULES
+---
+>                                      VINCENT
+6109c6109
+<                                      JULES
+---
+>                                      VINCENT
+6122c6122
+<                                      JULES
+---
+>                                      VINCENT
+6139c6139
+<                                      JULES
+---
+>                                      VINCENT
+6145c6145
+<                                      JULES
+---
+>                                      VINCENT
+6298c6298
+<                                      JULES
+---
+>                                      VINCENT
+6307c6307
+<                                      JULES
+---
+>                                      VINCENT
+6377c6377
+<                                      VINCENT
+---
+>                                      JULES
+6386c6386
+<                                      VINCENT
+---
+>                                      JULES
+6401c6401
+<                                      JULES
+---
+>                                      VINCENT
+6405c6405
+<                                      VINCENT
+---
+>                                      JULES
+6497c6497
+<                                      JULES
+---
+>                                      VINCENT
+6502c6502
+<                                      VINCENT
+---
+>                                      JULES
+6508c6508
+<                                      JULES
+---
+>                                      VINCENT
+6515c6515
+<                                      VINCENT
+---
+>                                      JULES
+6525c6525
+<                                      JULES
+---
+>                                      VINCENT
+6575c6575
+<                                      VINCENT
+---
+>                                      JULES
+6588c6588
+<                                      JULES
+---
+>                                      VINCENT
+6591c6591
+<                                      VINCENT
+---
+>                                      JULES
+6598c6598
+<                                      VINCENT
+---
+>                                      JULES
+6608c6608
+<                                      JULES
+---
+>                                      VINCENT
+6627c6627
+<                                      JULES
+---
+>                                      VINCENT
+6653c6653
+<                JULES AND VINCENT In their tee-shirts and swim trunks. They 
+---
+>                VINCENT AND JULES In their tee-shirts and swim trunks. They 
+6669c6669
+<                                      JULES
+---
+>                                      VINCENT
+6677c6677
+<                                      JULES
+---
+>                                      VINCENT
+6707c6707
+<                                      (TO JULES)
+---
+>                                      (TO VINCENT)
+6710c6710
+<                                      JULES
+---
+>                                      VINCENT
+6716c6716
+<                                      JULES
+---
+>                                      VINCENT
+6726c6726
+<                                      VINCENT
+---
+>                                      JULES
+6743c6743
+<                                      JULES
+---
+>                                      VINCENT
+6770c6770
+<                                      VINCENT
+---
+>                                      JULES
+6773c6773
+<                                      JULES
+---
+>                                      VINCENT
+6797c6797
+<                                      JULES
+---
+>                                      VINCENT
+6802c6802
+<                                      JULES
+---
+>                                      VINCENT
+6833c6833
+<                                      JULES
+---
+>                                      VINCENT
+6836c6836
+<                                      VINCENT
+---
+>                                      JULES
+6841c6841
+<                                      JULES
+---
+>                                      VINCENT
+6852c6852
+<                                      VINCENT
+---
+>                                      JULES
+6858c6858
+<                                      JULES
+---
+>                                      VINCENT
+6861c6861
+<                                      VINCENT
+---
+>                                      JULES
+6864c6864
+<                                      JULES
+---
+>                                      VINCENT
+6868c6868
+<                                      VINCENT
+---
+>                                      JULES
+6871c6871
+<                                      JULES
+---
+>                                      VINCENT
+6875c6875
+<                                      VINCENT
+---
+>                                      JULES
+6879c6879
+<                                      JULES
+---
+>                                      VINCENT
+6889c6889
+<                                      VINCENT
+---
+>                                      JULES
+6893c6893
+<                                      JULES
+---
+>                                      VINCENT
+6896c6896
+<                                      VINCENT
+---
+>                                      JULES
+6900c6900
+<                                      JULES
+---
+>                                      VINCENT
+6906c6906
+<                                      VINCENT
+---
+>                                      JULES
+6911c6911
+<                                      JULES
+---
+>                                      VINCENT
+6918c6918
+<                                      VINCENT
+---
+>                                      JULES
+6922c6922
+<                                      JULES
+---
+>                                      VINCENT
+6925c6925
+<                                      VINCENT
+---
+>                                      JULES
+6929c6929
+<                                      JULES
+---
+>                                      VINCENT
+6932c6932
+<                                      VINCENT
+---
+>                                      JULES
+6936c6936
+<                                      JULES
+---
+>                                      VINCENT
+6939c6939
+<                                      VINCENT
+---
+>                                      JULES
+6942c6942
+<                                      JULES
+---
+>                                      VINCENT
+6945c6945
+<                                      VINCENT
+---
+>                                      JULES
+6951c6951
+<                                      JULES
+---
+>                                      VINCENT
+6965c6965
+<                                      VINCENT
+---
+>                                      JULES
+6968c6968
+<                                      JULES
+---
+>                                      VINCENT
+6973c6973
+<                                      VINCENT
+---
+>                                      JULES
+6977c6977
+<                                      JULES
+---
+>                                      VINCENT
+6989c6989
+<                                      VINCENT
+---
+>                                      JULES
+6993c6993
+<                                      JULES
+---
+>                                      VINCENT
+6999c6999
+<                                      VINCENT
+---
+>                                      JULES
+7002c7002
+<                                      JULES
+---
+>                                      VINCENT
+7007c7007
+<                                      VINCENT
+---
+>                                      JULES
+7011c7011
+<                                      JULES
+---
+>                                      VINCENT
+7015c7015
+<                                      VINCENT
+---
+>                                      JULES
+7018c7018
+<                                      JULES
+---
+>                                      VINCENT
+7022c7022
+<                                      VINCENT
+---
+>                                      JULES
+7025c7025
+<                                      JULES
+---
+>                                      VINCENT
+7029c7029
+<                                      VINCENT
+---
+>                                      JULES
+7041c7041
+<                                      JULES
+---
+>                                      VINCENT
+7045c7045
+<                                      VINCENT
+---
+>                                      JULES
+7050c7050
+<                                      JULES
+---
+>                                      VINCENT
+7053c7053
+<                                      VINCENT
+---
+>                                      JULES
+7056c7056
+<                                      JULES
+---
+>                                      VINCENT
+7061c7061
+<                                      VINCENT
+---
+>                                      JULES
+7185c7185
+<                                      JULES
+---
+>                                      VINCENT
+7191c7191
+<                                      JULES
+---
+>                                      VINCENT
+7197c7197
+<                                      JULES
+---
+>                                      VINCENT
+7206c7206
+<                                      JULES
+---
+>                                      VINCENT
+7216c7216
+<                                      JULES
+---
+>                                      VINCENT
+7232c7232
+<                                      JULES
+---
+>                                      VINCENT
+7247c7247
+<                                      JULES
+---
+>                                      VINCENT
+7261c7261
+<                                      JULES
+---
+>                                      VINCENT
+7266c7266
+<                                      JULES
+---
+>                                      VINCENT
+7311c7311
+<                                      JULES
+---
+>                                      VINCENT
+7322c7322
+<                                      JULES
+---
+>                                      VINCENT
+7329c7329
+<                                      JULES
+---
+>                                      VINCENT
+7335c7335
+<                                      JULES
+---
+>                                      VINCENT
+7341c7341
+<                                      JULES
+---
+>                                      VINCENT
+7350c7350
+<                                      JULES
+---
+>                                      VINCENT
+7359c7359
+<                                      JULES
+---
+>                                      VINCENT
+7366c7366
+<                                      JULES
+---
+>                                      VINCENT
+7373c7373
+<                                      JULES
+---
+>                                      VINCENT
+7384c7384
+<                                      JULES
+---
+>                                      VINCENT
+7394c7394
+<                                      JULES
+---
+>                                      VINCENT
+7406c7406
+<                                      JULES
+---
+>                                      VINCENT
+7424c7424
+<                                      VINCENT (O.S.)
+---
+>                                      JULES (O.S.)
+7432c7432
+<                                      JULES
+---
+>                                      VINCENT
+7444c7444
+<                                      VINCENT
+---
+>                                      JULES
+7448c7448
+<                                      JULES
+---
+>                                      VINCENT
+7453c7453
+<                                      VINCENT
+---
+>                                      JULES
+7456c7456
+<                                      JULES
+---
+>                                      VINCENT
+7462c7462
+<                                      JULES
+---
+>                                      VINCENT
+7473c7473
+<                                      JULES
+---
+>                                      VINCENT
+7480c7480
+<                                      JULES
+---
+>                                      VINCENT
+7488c7488
+<                                      JULES
+---
+>                                      VINCENT
+7494c7494
+<                                      VINCENT
+---
+>                                      JULES
+7499c7499
+<                                      JULES
+---
+>                                      VINCENT
+7509c7509
+<                                      JULES
+---
+>                                      VINCENT
+7517c7517
+<                                      JULES
+---
+>                                      VINCENT
+7568c7568
+<                                      JULES
+---
+>                                      VINCENT
+7576c7576
+<                                      VINCENT
+---
+>                                      JULES
+7579c7579
+<                                      JULES
+---
+>                                      VINCENT
